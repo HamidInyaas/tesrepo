@@ -1,2 +1,2 @@
 # tesrepo
-for practice
+for practice and learning
